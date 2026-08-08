@@ -1,0 +1,55 @@
+#!/bin/bash
+mkdir -p public/images/dhaka-valley
+mkdir -p public/images/bay-icon/kolatoli
+mkdir -p public/images/bay-icon/sugandha
+mkdir -p public/images/memberships
+
+echo "Downloading Dhaka Valley images..."
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-20_at_4.19.48_PM_1_ou9ao3.jpg" -o "public/images/dhaka-valley/1.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232685/WhatsApp_Image_2026-02-20_at_4.19.49_PM_zgur4f.jpg" -o "public/images/dhaka-valley/2.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-20_at_4.19.48_PM_xdnmu6.jpg" -o "public/images/dhaka-valley/3.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-18_at_6.30.02_PM_xnhzuq.jpg" -o "public/images/dhaka-valley/4.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-18_at_6.30.02_PM_3_zcpeol.jpg" -o "public/images/dhaka-valley/5.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-04_at_12.06.15_PM_mpbfu9.jpg" -o "public/images/dhaka-valley/6.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-18_at_6.30.02_PM_2_xmjcyx.jpg" -o "public/images/dhaka-valley/7.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-04_at_12.06.14_PM_u7jftw.jpg" -o "public/images/dhaka-valley/8.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232684/WhatsApp_Image_2026-02-18_at_6.30.02_PM_1_wizbty.jpg" -o "public/images/dhaka-valley/9.jpg"
+curl -s -L "https://res.cloudinary.com/aqgdyno7/image/upload/v1783232683/WhatsApp_Image_2026-02-04_at_12.06.14_PM_2_bhpdch.jpg" -o "public/images/dhaka-valley/10.jpg"
+
+echo "Downloading Bay Icon Kolatoli images..."
+curl -s -L "https://www.thebayicon.com/assets/imgi1-QokwYD.png" -o "public/images/bay-icon/kolatoli/1.png"
+curl -s -L "https://www.thebayicon.com/assets/room1-DvcOTv5p.jpg" -o "public/images/bay-icon/kolatoli/2.jpg"
+curl -s -L "https://www.thebayicon.com/assets/room2-CCu6WpF6.jpg" -o "public/images/bay-icon/kolatoli/3.jpg"
+curl -s -L "https://www.thebayicon.com/assets/pool-x-Q8BuWP.png" -o "public/images/bay-icon/kolatoli/4.png"
+curl -s -L "https://www.thebayicon.com/assets/rooftop-CP7r5NA6.png" -o "public/images/bay-icon/kolatoli/5.png"
+curl -s -L "https://www.thebayicon.com/assets/fitness-YtrMiA_M.png" -o "public/images/bay-icon/kolatoli/6.png"
+curl -s -L "https://www.thebayicon.com/assets/atrium-Ds1A27K4.png" -o "public/images/bay-icon/kolatoli/7.png"
+curl -s -L "https://www.thebayicon.com/assets/evening-4gT_vMnL.png" -o "public/images/bay-icon/kolatoli/8.png"
+curl -s -L "https://www.thebayicon.com/assets/grand-D8BVXqp8.png" -o "public/images/bay-icon/kolatoli/9.png"
+curl -s -L "https://www.thebayicon.com/assets/reception-BkudCQ1l.png" -o "public/images/bay-icon/kolatoli/10.png"
+curl -s -L "https://www.thebayicon.com/assets/mezzanine-DleATfQF.png" -o "public/images/bay-icon/kolatoli/11.png"
+curl -s -L "https://www.thebayicon.com/assets/ocean-BxI_XM5F.png" -o "public/images/bay-icon/kolatoli/12.png"
+curl -s -L "https://www.thebayicon.com/assets/Hero_Night-BJ5XxJjr.jpeg" -o "public/images/bay-icon/kolatoli/13.jpeg"
+curl -s -L "https://www.thebayicon.com/assets/MOSQUE-NIGHT%20(1)-CXTQX26S.jpeg" -o "public/images/bay-icon/kolatoli/14.jpeg"
+curl -s -L "https://www.thebayicon.com/assets/Swimming%20Pool%20(1)--q9xzTK-.png" -o "public/images/bay-icon/kolatoli/15.png"
+
+echo "Downloading Bay Icon Sugandha images..."
+curl -s -L "https://www.thebayicon.com/assets/land_view_sugandha-7Go1cpNe.png" -o "public/images/bay-icon/sugandha/1.png"
+curl -s -L "https://www.thebayicon.com/assets/Sugandha%201-DXBDt4k3.png" -o "public/images/bay-icon/sugandha/2.png"
+curl -s -L "https://www.thebayicon.com/assets/Sugandha%20Land-nAZUZj55.png" -o "public/images/bay-icon/sugandha/3.png"
+curl -s -L "https://www.thebayicon.com/assets/image-FQLsVtu1.png" -o "public/images/bay-icon/sugandha/4.png"
+curl -s -L "https://www.thebayicon.com/assets/image%20copy-Cq6V2XpQ.png" -o "public/images/bay-icon/sugandha/5.png"
+curl -s -L "https://www.thebayicon.com/assets/image%20copy%202-BTAw0cn2.png" -o "public/images/bay-icon/sugandha/6.png"
+curl -s -L "https://www.thebayicon.com/assets/image%20copy%203-D6hhZ29k.png" -o "public/images/bay-icon/sugandha/7.png"
+curl -s -L "https://www.thebayicon.com/assets/image%20copy%204-CRU-ClB8.png" -o "public/images/bay-icon/sugandha/8.png"
+curl -s -L "https://www.thebayicon.com/assets/image%20copy%205-BxxxxpP4.png" -o "public/images/bay-icon/sugandha/9.png"
+
+echo "Downloading Membership images..."
+curl -s -L "https://www.thebayicon.com/assets/imgi1-BN75h5hG.png" -o "public/images/memberships/silver.png"
+curl -s -L "https://www.thebayicon.com/assets/imgi2-Cae6BzuJ.png" -o "public/images/memberships/gold.png"
+curl -s -L "https://www.thebayicon.com/assets/imgi3-BgQokwYD.png" -o "public/images/memberships/elite.png"
+curl -s -L "https://www.thebayicon.com/assets/imgi4-C9wBbXVG.png" -o "public/images/memberships/signature.png"
+curl -s -L "https://www.thebayicon.com/assets/imgi5-Cwzh5xk-.png" -o "public/images/memberships/royal.png"
+curl -s -L "https://www.thebayicon.com/assets/imgi6-n_VSzq54.png" -o "public/images/memberships/icon.png"
+
+echo "Done!"
