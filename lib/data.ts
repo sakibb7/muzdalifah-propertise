@@ -111,6 +111,48 @@ import ecocityS3BrochureMainImg7 from "@/public/images/eco-city-sector-3/eco-s3-
 import ecocityS3BrochureMainImg8 from "@/public/images/eco-city-sector-3/eco-s3-main-8.jpg"
 import ecocityS3BrochureMainImg9 from "@/public/images/eco-city-sector-3/eco-s3-main-9.jpg"
 
+import ecocitys2BrochurePreviewImg1 from "@/public/images/eco-city-sector-2/eco-s2-01.jpg"
+import ecocitys2BrochurePreviewImg2 from "@/public/images/eco-city-sector-2/eco-s2-02.jpg"
+import ecocitys2BrochurePreviewImg3 from "@/public/images/eco-city-sector-2/eco-s2-03.jpg"
+import ecocitys2BrochurePreviewImg4 from "@/public/images/eco-city-sector-2/eco-s2-04.jpg"
+import ecocitys2BrochurePreviewImg5 from "@/public/images/eco-city-sector-2/eco-s2-05.jpg"
+import ecocitys2BrochurePreviewImg6 from "@/public/images/eco-city-sector-2/eco-s2-06.jpg"
+import ecocitys2BrochurePreviewImg7 from "@/public/images/eco-city-sector-2/eco-s2-07.jpg"
+import ecocitys2BrochurePreviewImg8 from "@/public/images/eco-city-sector-2/eco-s2-08.jpg"
+import ecocitys2BrochurePreviewImg9 from "@/public/images/eco-city-sector-2/eco-s2-09.jpg"
+
+import ecocitys2BrochureMainImg1 from "@/public/images/eco-city-sector-2/eco-s2-main-1.jpg"
+import ecocitys2BrochureMainImg2 from "@/public/images/eco-city-sector-2/eco-s2-main-2.jpg"
+import ecocitys2BrochureMainImg3 from "@/public/images/eco-city-sector-2/eco-s2-main-3.jpg"
+import ecocitys2BrochureMainImg4 from "@/public/images/eco-city-sector-2/eco-s2-main-4.jpg"
+import ecocitys2BrochureMainImg5 from "@/public/images/eco-city-sector-2/eco-s2-main-5.jpg"
+import ecocitys2BrochureMainImg6 from "@/public/images/eco-city-sector-2/eco-s2-main-6.jpg"
+import ecocitys2BrochureMainImg7 from "@/public/images/eco-city-sector-2/eco-s2-main-7.jpg"
+import ecocitys2BrochureMainImg8 from "@/public/images/eco-city-sector-2/eco-s2-main-8.jpg"
+import ecocitys2BrochureMainImg9 from "@/public/images/eco-city-sector-2/eco-s2-main-9.jpg"
+
+import ecoCityS1BrochurePreview1 from "@/public/images/eco-city-sector-1/eco-s1-preview-01.jpg"
+import ecoCityS1BrochurePreview2 from "@/public/images/eco-city-sector-1/eco-s1-preview-02.jpg"
+import ecoCityS1BrochurePreview3 from "@/public/images/eco-city-sector-1/eco-s1-preview-03.jpg"
+import ecoCityS1BrochurePreview4 from "@/public/images/eco-city-sector-1/eco-s1-preview-04.jpg"
+import ecoCityS1BrochurePreview5 from "@/public/images/eco-city-sector-1/eco-s1-preview-05.jpg"
+import ecoCityS1BrochurePreview6 from "@/public/images/eco-city-sector-1/eco-s1-preview-06.jpg"
+import ecoCityS1BrochurePreview7 from "@/public/images/eco-city-sector-1/eco-s1-preview-07.jpg"
+import ecoCityS1BrochurePreview8 from "@/public/images/eco-city-sector-1/eco-s1-preview-08.jpg"
+import ecoCityS1BrochurePreview9 from "@/public/images/eco-city-sector-1/eco-s1-preview-09.jpg"
+
+import ecoCityS1BrochureMain1 from "@/public/images/eco-city-sector-1/eco-s1-main-1.jpg"
+import ecoCityS1BrochureMain2 from "@/public/images/eco-city-sector-1/eco-s1-main-2.jpg"
+import ecoCityS1BrochureMain3 from "@/public/images/eco-city-sector-1/eco-s1-main-3.jpg"
+import ecoCityS1BrochureMain4 from "@/public/images/eco-city-sector-1/eco-s1-main-4.jpg"
+import ecoCityS1BrochureMain5 from "@/public/images/eco-city-sector-1/eco-s1-main-5.jpg"
+import ecoCityS1BrochureMain6 from "@/public/images/eco-city-sector-1/eco-s1-main-6.jpg"
+import ecoCityS1BrochureMain7 from "@/public/images/eco-city-sector-1/eco-s1-main-7.jpg"
+import ecoCityS1BrochureMain8 from "@/public/images/eco-city-sector-1/eco-s1-main-8.jpg"
+import ecoCityS1BrochureMain9 from "@/public/images/eco-city-sector-1/eco-s1-main-9.jpg"
+
+
+
 
 export const navItems: NavItem[] = [
   { label: 'হোম', href: '/' },
@@ -232,6 +274,78 @@ export const projects: Project[] = [
 
     brochure: [
       {
+        previewImage: ecoCityS1BrochurePreview1,
+        largeImage: ecoCityS1BrochureMain1
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview2,
+        largeImage: ecoCityS1BrochureMain2
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview3,
+        largeImage: ecoCityS1BrochureMain3
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview4,
+        largeImage: ecoCityS1BrochureMain4
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview5,
+        largeImage: ecoCityS1BrochureMain5
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview6,
+        largeImage: ecoCityS1BrochureMain6
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview7,
+        largeImage: ecoCityS1BrochureMain7
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview8,
+        largeImage: ecoCityS1BrochureMain8
+      },
+      {
+        previewImage: ecoCityS1BrochurePreview9,
+        largeImage: ecoCityS1BrochureMain9
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg1,
+        largeImage: ecocitys2BrochureMainImg1
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg2,
+        largeImage: ecocitys2BrochureMainImg2
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg3,
+        largeImage: ecocitys2BrochureMainImg3
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg4,
+        largeImage: ecocitys2BrochureMainImg4
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg5,
+        largeImage: ecocitys2BrochureMainImg5
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg6,
+        largeImage: ecocitys2BrochureMainImg6
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg7,
+        largeImage: ecocitys2BrochureMainImg7
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg8,
+        largeImage: ecocitys2BrochureMainImg8
+      },
+      {
+        previewImage: ecocitys2BrochurePreviewImg9,
+        largeImage: ecocitys2BrochureMainImg9
+      },
+      {
         previewImage: ecocityS3BrochurePreviewImg1,
         largeImage: ecocityS3BrochureMainImg1
       },
@@ -266,7 +380,8 @@ export const projects: Project[] = [
       {
         previewImage: ecocityS3BrochurePreviewImg9,
         largeImage: ecocityS3BrochureMainImg9
-      },
+      }
+
     ]
 
   },
